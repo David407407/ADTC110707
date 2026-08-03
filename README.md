@@ -1,2 +1,6 @@
 # ADTC110707
-Práctica de manipulación de repositorios.
+
+Project: Manipulación de repositorios
+Student: Andy David Tarango Calderón
+Practice on manipulating repositories
+Date: 08/03/26
